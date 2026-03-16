@@ -1,0 +1,45 @@
+
+using a .gitignore file to avoid certain information from being placed within a git commit
+
+git commands:
+git init
+git commit
+git merge
+git status
+git add
+
+ctrl + c is a cancel command
+
+you can use \ to treat it as a space
+ex: "git practice\"
+
+commands
+sudo - super user do
+pwd - print working directory
+touch - create file
+rm - remove
+rf - recurcivly, forcibly
+cd - change directory
+mkdir - make directory
+rmdir - remove directory
+echo - print to terminal
+cat - concatenate to view a file in the terminal
+ls - list directory
+a - all
+
+DO NOT RUN sudo rm -rf /
+
+examples:
+"echo this is a message"
+    + prints "this is a message" into the terminal
+echo "print('hello')" > hello.py
+    + redirects the statement into the hello.py file
+    + use >> to append to a file
+cat hello.py
+    + prints out the contents of the hello.py file into the terminal
+ls
+    + prints out all files and directories within the current directory
+ls -a
+    + prints out everything including hidden files, as well as . and .. which mean current directory and parent directory respectively
+touch .secrets
+    + creates a "secret file" which wont print in the ls command
